@@ -1,0 +1,5062 @@
+{
+    "orders": [
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0001",
+                "customer_name": "Amit Singh",
+                "order_date": "2026-05-24T17:38:00+05:30",
+                "estimated_delivery_time": "2026-05-28T17:38:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7960970848",
+                "courier_partner": "Delhivery",
+                "current_location": "Mumbai Hub, Maharashtra, India",
+                "last_updated": "2026-05-26T22:38:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-24T17:38:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-515",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-829",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-598",
+                    "name": "USB-C Hub",
+                    "quantity": 1,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Mumbai",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 5796.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1043.28,
+                "total_amount_inr": 6839.28,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0002",
+                "customer_name": "Pooja Das",
+                "order_date": "2026-05-29T10:36:00+05:30",
+                "estimated_delivery_time": "2026-06-01T10:36:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5450911794",
+                "courier_partner": "Blue Dart",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-29T11:36:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-29T10:36:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-130",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-656",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 8196.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1475.28,
+                "total_amount_inr": 9671.28,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0003",
+                "customer_name": "Priya Singh",
+                "order_date": "2026-05-27T11:10:00+05:30",
+                "estimated_delivery_time": "2026-05-31T11:10:00+05:30",
+                "current_status": "Packed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3468929894",
+                "courier_partner": "Delhivery",
+                "current_location": "Bangalore Hub, Karnataka, India",
+                "last_updated": "2026-05-28T20:10:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T11:10:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-701",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3499.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 629.82,
+                "total_amount_inr": 4128.82,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0004",
+                "customer_name": "Rahul Singh",
+                "order_date": "2026-05-24T10:58:00+05:30",
+                "estimated_delivery_time": "2026-05-29T10:58:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7382720196",
+                "courier_partner": "Delhivery",
+                "current_location": "Chennai Hub, Tamil Nadu, India",
+                "last_updated": "2026-05-24T20:58:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-24T10:58:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-366",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Chennai",
+                "state": "Tamil Nadu",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 599.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 107.82,
+                "total_amount_inr": 706.82,
+                "payment_method": "COD",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0005",
+                "customer_name": "Rohan Singh",
+                "order_date": "2026-05-27T21:30:00+05:30",
+                "estimated_delivery_time": "2026-05-30T21:30:00+05:30",
+                "current_status": "Packed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5680476156",
+                "courier_partner": "Ecom Express",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-29T23:30:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T21:30:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-404",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                },
+                {
+                    "item_id": "SKU-138",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3897.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 701.46,
+                "total_amount_inr": 4598.46,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0006",
+                "customer_name": "Priya Singh",
+                "order_date": "2026-05-28T04:55:00+05:30",
+                "estimated_delivery_time": "2026-06-03T04:55:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6839699619",
+                "courier_partner": "DTDC",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-05-29T10:55:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-28T04:55:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-432",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-452",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-140",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 10596.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1907.28,
+                "total_amount_inr": 12503.28,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0007",
+                "customer_name": "Priya Das",
+                "order_date": "2026-05-21T17:42:00+05:30",
+                "estimated_delivery_time": "2026-05-28T17:42:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9325382751",
+                "courier_partner": "Blue Dart",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-21T22:42:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-21T17:42:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-758",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1198.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 215.64,
+                "total_amount_inr": 1413.64,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0008",
+                "customer_name": "Rohan Singh",
+                "order_date": "2026-06-02T09:37:00+05:30",
+                "estimated_delivery_time": "2026-06-05T09:37:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-1732111459",
+                "courier_partner": "Ecom Express",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-06-02T12:37:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-02T09:37:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-159",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1798.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 323.64,
+                "total_amount_inr": 2121.64,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0009",
+                "customer_name": "Rahul Kumar",
+                "order_date": "2026-05-23T15:15:00+05:30",
+                "estimated_delivery_time": "2026-05-27T15:15:00+05:30",
+                "current_status": "Delivered",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3126763717",
+                "courier_partner": "DTDC",
+                "current_location": "Chennai Hub, Tamil Nadu, India",
+                "last_updated": "2026-05-25T16:15:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T15:15:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-837",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Chennai",
+                "state": "Tamil Nadu",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 4998.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 899.64,
+                "total_amount_inr": 5897.64,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0010",
+                "customer_name": "Arjun Sharma",
+                "order_date": "2026-05-27T10:00:00+05:30",
+                "estimated_delivery_time": "2026-05-29T10:00:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6057329853",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Bangalore Hub, Karnataka, India",
+                "last_updated": "2026-05-27T12:00:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T10:00:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-724",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6998.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1259.64,
+                "total_amount_inr": 8257.64,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0011",
+                "customer_name": "Rohan Nair",
+                "order_date": "2026-06-01T22:37:00+05:30",
+                "estimated_delivery_time": "2026-06-07T22:37:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4233911546",
+                "courier_partner": "Ecom Express",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-06-03T06:37:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T22:37:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-452",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-433",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-816",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 5596.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1007.28,
+                "total_amount_inr": 6603.28,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0012",
+                "customer_name": "Anjali Singh",
+                "order_date": "2026-05-28T03:27:00+05:30",
+                "estimated_delivery_time": "2026-06-03T03:27:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-1878801419",
+                "courier_partner": "DTDC",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-05-28T08:27:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-28T03:27:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-810",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 1,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1999.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 359.82,
+                "total_amount_inr": 2358.82,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0013",
+                "customer_name": "Riya Reddy",
+                "order_date": "2026-05-23T09:01:00+05:30",
+                "estimated_delivery_time": "2026-05-28T09:01:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4400662798",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Pune Hub, Maharashtra, India",
+                "last_updated": "2026-05-25T10:01:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T09:01:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-529",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Pune",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3998.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 719.64,
+                "total_amount_inr": 4717.64,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0014",
+                "customer_name": "Pooja Kumar",
+                "order_date": "2026-05-23T17:39:00+05:30",
+                "estimated_delivery_time": "2026-05-29T17:39:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4243820663",
+                "courier_partner": "DTDC",
+                "current_location": "Bangalore Hub, Karnataka, India",
+                "last_updated": "2026-05-24T05:39:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T17:39:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-911",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                },
+                {
+                    "item_id": "SKU-650",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 5497.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 989.46,
+                "total_amount_inr": 6486.46,
+                "payment_method": "Credit Card",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0015",
+                "customer_name": "Vihaan Nair",
+                "order_date": "2026-05-22T07:55:00+05:30",
+                "estimated_delivery_time": "2026-05-27T07:55:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9280034082",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-22T12:55:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-22T07:55:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-266",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-878",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-248",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 9096.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1637.28,
+                "total_amount_inr": 10733.28,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0016",
+                "customer_name": "Kavya Das",
+                "order_date": "2026-05-25T08:49:00+05:30",
+                "estimated_delivery_time": "2026-05-30T08:49:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-2365067072",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Chennai Hub, Tamil Nadu, India",
+                "last_updated": "2026-05-25T15:49:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-25T08:49:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-551",
+                    "name": "Gaming Headset",
+                    "quantity": 2,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-926",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Chennai",
+                "state": "Tamil Nadu",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 8996.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1619.28,
+                "total_amount_inr": 10615.28,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0017",
+                "customer_name": "Pooja Singh",
+                "order_date": "2026-06-01T23:40:00+05:30",
+                "estimated_delivery_time": "2026-06-07T23:40:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3845632462",
+                "courier_partner": "Ecom Express",
+                "current_location": "Bangalore Hub, Karnataka, India",
+                "last_updated": "2026-06-04T09:40:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T23:40:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-125",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-736",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-593",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 10895.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1961.1,
+                "total_amount_inr": 12856.1,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0018",
+                "customer_name": "Neha Kumar",
+                "order_date": "2026-05-25T00:26:00+05:30",
+                "estimated_delivery_time": "2026-06-01T00:26:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9911635988",
+                "courier_partner": "Blue Dart",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-05-26T07:26:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-25T00:26:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-953",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 4998.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 899.64,
+                "total_amount_inr": 5897.64,
+                "payment_method": "Credit Card",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0019",
+                "customer_name": "Riya Nair",
+                "order_date": "2026-06-01T19:34:00+05:30",
+                "estimated_delivery_time": "2026-06-07T19:34:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3520042897",
+                "courier_partner": "DTDC",
+                "current_location": "Mumbai Hub, Maharashtra, India",
+                "last_updated": "2026-06-04T02:34:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T19:34:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-398",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                },
+                {
+                    "item_id": "SKU-913",
+                    "name": "USB-C Hub",
+                    "quantity": 1,
+                    "unit_price_inr": 1499.0
+                },
+                {
+                    "item_id": "SKU-433",
+                    "name": "Gaming Headset",
+                    "quantity": 2,
+                    "unit_price_inr": 2999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Mumbai",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 11495.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 2069.1,
+                "total_amount_inr": 13564.1,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0020",
+                "customer_name": "Aarav Reddy",
+                "order_date": "2026-05-21T23:30:00+05:30",
+                "estimated_delivery_time": "2026-05-27T23:30:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7576371983",
+                "courier_partner": "Blue Dart",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-22T06:30:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-21T23:30:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-507",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3499.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 629.82,
+                "total_amount_inr": 4128.82,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0021",
+                "customer_name": "Vihaan Reddy",
+                "order_date": "2026-06-01T20:05:00+05:30",
+                "estimated_delivery_time": "2026-06-08T20:05:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7271420287",
+                "courier_partner": "Blue Dart",
+                "current_location": "Pune Hub, Maharashtra, India",
+                "last_updated": "2026-06-03T00:05:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T20:05:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-227",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                },
+                {
+                    "item_id": "SKU-455",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Pune",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6997.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1259.46,
+                "total_amount_inr": 8256.46,
+                "payment_method": "COD",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0022",
+                "customer_name": "Priya Sharma",
+                "order_date": "2026-06-02T02:11:00+05:30",
+                "estimated_delivery_time": "2026-06-08T02:11:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7162217285",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-06-02T05:11:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-02T02:11:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-275",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                },
+                {
+                    "item_id": "SKU-271",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-585",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6997.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1259.46,
+                "total_amount_inr": 8256.46,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0023",
+                "customer_name": "Kavya Patel",
+                "order_date": "2026-05-22T12:04:00+05:30",
+                "estimated_delivery_time": "2026-05-26T12:04:00+05:30",
+                "current_status": "Packed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6237087707",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-23T14:04:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-22T12:04:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-849",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-354",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6497.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1169.46,
+                "total_amount_inr": 7666.46,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0024",
+                "customer_name": "Vihaan Patel",
+                "order_date": "2026-06-01T04:44:00+05:30",
+                "estimated_delivery_time": "2026-06-08T04:44:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7256907722",
+                "courier_partner": "Delhivery",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-06-01T08:44:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T04:44:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-601",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-391",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 4697.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 845.46,
+                "total_amount_inr": 5542.46,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0025",
+                "customer_name": "Anjali Das",
+                "order_date": "2026-05-23T07:55:00+05:30",
+                "estimated_delivery_time": "2026-05-29T07:55:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4858575195",
+                "courier_partner": "Ecom Express",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-23T17:55:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T07:55:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-801",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 1,
+                    "unit_price_inr": 1999.0
+                },
+                {
+                    "item_id": "SKU-407",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-404",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6796.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1223.28,
+                "total_amount_inr": 8019.28,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0026",
+                "customer_name": "Aarav Das",
+                "order_date": "2026-05-27T06:36:00+05:30",
+                "estimated_delivery_time": "2026-06-02T06:36:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3577834980",
+                "courier_partner": "Ecom Express",
+                "current_location": "Mumbai Hub, Maharashtra, India",
+                "last_updated": "2026-05-29T18:36:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T06:36:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-846",
+                    "name": "USB-C Hub",
+                    "quantity": 1,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Mumbai",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1499.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 269.82,
+                "total_amount_inr": 1768.82,
+                "payment_method": "Credit Card",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0027",
+                "customer_name": "Aditya Mehta",
+                "order_date": "2026-05-31T19:54:00+05:30",
+                "estimated_delivery_time": "2026-06-04T19:54:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7551340900",
+                "courier_partner": "Delhivery",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-06-02T02:54:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-31T19:54:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-334",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-501",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 1,
+                    "unit_price_inr": 1999.0
+                },
+                {
+                    "item_id": "SKU-538",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 10197.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1835.46,
+                "total_amount_inr": 12032.46,
+                "payment_method": "Credit Card",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0028",
+                "customer_name": "Arjun Kumar",
+                "order_date": "2026-05-25T05:16:00+05:30",
+                "estimated_delivery_time": "2026-05-28T05:16:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-8615442505",
+                "courier_partner": "Delhivery",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-27T12:16:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-25T05:16:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-417",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 1,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1999.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 359.82,
+                "total_amount_inr": 2358.82,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0029",
+                "customer_name": "Aditya Sharma",
+                "order_date": "2026-05-21T14:13:00+05:30",
+                "estimated_delivery_time": "2026-05-23T14:13:00+05:30",
+                "current_status": "Delivered",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4706685042",
+                "courier_partner": "Delhivery",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-05-21T18:13:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-21T14:13:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-370",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2400.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 432.0,
+                "total_amount_inr": 2832.0,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0030",
+                "customer_name": "Neha Kumar",
+                "order_date": "2026-05-31T17:22:00+05:30",
+                "estimated_delivery_time": "2026-06-06T17:22:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5572309905",
+                "courier_partner": "Ecom Express",
+                "current_location": "Hyderabad Hub, Telangana, India",
+                "last_updated": "2026-06-01T03:22:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-31T17:22:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-267",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-291",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-286",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 7796.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1403.28,
+                "total_amount_inr": 9199.28,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0031",
+                "customer_name": "Anjali Singh",
+                "order_date": "2026-05-28T12:47:00+05:30",
+                "estimated_delivery_time": "2026-06-01T12:47:00+05:30",
+                "current_status": "Packed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7338571385",
+                "courier_partner": "Delhivery",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-05-30T17:47:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-28T12:47:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-367",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                },
+                {
+                    "item_id": "SKU-158",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 8996.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1619.28,
+                "total_amount_inr": 10615.28,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0032",
+                "customer_name": "Aditya Patel",
+                "order_date": "2026-05-27T02:28:00+05:30",
+                "estimated_delivery_time": "2026-06-03T02:28:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6002894217",
+                "courier_partner": "Blue Dart",
+                "current_location": "Hyderabad Hub, Telangana, India",
+                "last_updated": "2026-05-29T10:28:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T02:28:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-535",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                },
+                {
+                    "item_id": "SKU-349",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 9398.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1691.64,
+                "total_amount_inr": 11089.64,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0033",
+                "customer_name": "Neha Kumar",
+                "order_date": "2026-05-25T11:31:00+05:30",
+                "estimated_delivery_time": "2026-05-29T11:31:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-1657597908",
+                "courier_partner": "Ecom Express",
+                "current_location": "Chennai Hub, Tamil Nadu, India",
+                "last_updated": "2026-05-26T23:31:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-25T11:31:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-861",
+                    "name": "USB-C Hub",
+                    "quantity": 1,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Chennai",
+                "state": "Tamil Nadu",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1499.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 269.82,
+                "total_amount_inr": 1768.82,
+                "payment_method": "UPI",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0034",
+                "customer_name": "Priya Mehta",
+                "order_date": "2026-05-25T21:59:00+05:30",
+                "estimated_delivery_time": "2026-05-27T21:59:00+05:30",
+                "current_status": "Packed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-8517899680",
+                "courier_partner": "Ecom Express",
+                "current_location": "Hyderabad Hub, Telangana, India",
+                "last_updated": "2026-05-26T05:59:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-25T21:59:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-744",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                },
+                {
+                    "item_id": "SKU-920",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6996.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1259.28,
+                "total_amount_inr": 8255.28,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0035",
+                "customer_name": "Sai Mehta",
+                "order_date": "2026-06-01T08:13:00+05:30",
+                "estimated_delivery_time": "2026-06-03T08:13:00+05:30",
+                "current_status": "Packed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3269481603",
+                "courier_partner": "DTDC",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-06-02T12:13:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T08:13:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-600",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1200.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 216.0,
+                "total_amount_inr": 1416.0,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0036",
+                "customer_name": "Kavya Das",
+                "order_date": "2026-05-28T10:53:00+05:30",
+                "estimated_delivery_time": "2026-05-30T10:53:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4140789052",
+                "courier_partner": "Blue Dart",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-29T18:53:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-28T10:53:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-655",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-105",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 8497.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1529.46,
+                "total_amount_inr": 10026.46,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0037",
+                "customer_name": "Aarav Das",
+                "order_date": "2026-06-01T14:25:00+05:30",
+                "estimated_delivery_time": "2026-06-07T14:25:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9779980372",
+                "courier_partner": "DTDC",
+                "current_location": "Bangalore Hub, Karnataka, India",
+                "last_updated": "2026-06-02T22:25:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T14:25:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-781",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1198.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 215.64,
+                "total_amount_inr": 1413.64,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0038",
+                "customer_name": "Rahul Mehta",
+                "order_date": "2026-05-24T00:25:00+05:30",
+                "estimated_delivery_time": "2026-05-30T00:25:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-2111842612",
+                "courier_partner": "DTDC",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-26T12:25:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-24T00:25:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-556",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-152",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-219",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 5994.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1078.92,
+                "total_amount_inr": 7072.92,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0039",
+                "customer_name": "Riya Mehta",
+                "order_date": "2026-05-21T10:49:00+05:30",
+                "estimated_delivery_time": "2026-05-24T10:49:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4773348893",
+                "courier_partner": "Delhivery",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-05-21T16:49:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-21T10:49:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-139",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 4998.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 899.64,
+                "total_amount_inr": 5897.64,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0040",
+                "customer_name": "Riya Sharma",
+                "order_date": "2026-05-26T03:03:00+05:30",
+                "estimated_delivery_time": "2026-05-31T03:03:00+05:30",
+                "current_status": "Packed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7802583314",
+                "courier_partner": "Blue Dart",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-27T13:03:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-26T03:03:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-672",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3998.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 719.64,
+                "total_amount_inr": 4717.64,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0041",
+                "customer_name": "Sneha Nair",
+                "order_date": "2026-05-24T23:17:00+05:30",
+                "estimated_delivery_time": "2026-05-30T23:17:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3154208303",
+                "courier_partner": "Ecom Express",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-05-27T09:17:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-24T23:17:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-535",
+                    "name": "Gaming Headset",
+                    "quantity": 2,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-683",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 12996.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 2339.28,
+                "total_amount_inr": 15335.28,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0042",
+                "customer_name": "Sai Mehta",
+                "order_date": "2026-06-01T19:33:00+05:30",
+                "estimated_delivery_time": "2026-06-04T19:33:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6375838320",
+                "courier_partner": "Blue Dart",
+                "current_location": "Hyderabad Hub, Telangana, India",
+                "last_updated": "2026-06-02T05:33:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T19:33:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-550",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1798.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 323.64,
+                "total_amount_inr": 2121.64,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0043",
+                "customer_name": "Riya Trivedi",
+                "order_date": "2026-05-27T04:35:00+05:30",
+                "estimated_delivery_time": "2026-05-29T04:35:00+05:30",
+                "current_status": "Delivered",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9014298466",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-29T08:35:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T04:35:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-256",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-283",
+                    "name": "Gaming Headset",
+                    "quantity": 2,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-772",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 14196.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 2555.28,
+                "total_amount_inr": 16751.28,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0044",
+                "customer_name": "Rahul Sharma",
+                "order_date": "2026-05-27T00:17:00+05:30",
+                "estimated_delivery_time": "2026-06-01T00:17:00+05:30",
+                "current_status": "Delivered",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3527934311",
+                "courier_partner": "Blue Dart",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-05-27T04:17:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T00:17:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-576",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-863",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-778",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 1,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6097.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1097.46,
+                "total_amount_inr": 7194.46,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0045",
+                "customer_name": "Sneha Reddy",
+                "order_date": "2026-05-28T11:10:00+05:30",
+                "estimated_delivery_time": "2026-05-30T11:10:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4822233253",
+                "courier_partner": "Ecom Express",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-30T17:10:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-28T11:10:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-409",
+                    "name": "USB-C Hub",
+                    "quantity": 1,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1499.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 269.82,
+                "total_amount_inr": 1768.82,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0046",
+                "customer_name": "Rahul Sharma",
+                "order_date": "2026-05-27T06:16:00+05:30",
+                "estimated_delivery_time": "2026-06-03T06:16:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6397897001",
+                "courier_partner": "Ecom Express",
+                "current_location": "Mumbai Hub, Maharashtra, India",
+                "last_updated": "2026-05-28T07:16:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T06:16:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-635",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-726",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-347",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Mumbai",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 9295.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1673.1,
+                "total_amount_inr": 10968.1,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0047",
+                "customer_name": "Arjun Singh",
+                "order_date": "2026-05-21T18:13:00+05:30",
+                "estimated_delivery_time": "2026-05-24T18:13:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4704177904",
+                "courier_partner": "Blue Dart",
+                "current_location": "Mumbai Hub, Maharashtra, India",
+                "last_updated": "2026-05-24T04:13:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-21T18:13:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-767",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Mumbai",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2998.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 539.64,
+                "total_amount_inr": 3537.64,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0048",
+                "customer_name": "Aarav Mehta",
+                "order_date": "2026-05-31T19:50:00+05:30",
+                "estimated_delivery_time": "2026-06-02T19:50:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5530098056",
+                "courier_partner": "Ecom Express",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-06-01T22:50:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-31T19:50:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-801",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                },
+                {
+                    "item_id": "SKU-523",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 1,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3199.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 575.82,
+                "total_amount_inr": 3774.82,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0049",
+                "customer_name": "Riya Gupta",
+                "order_date": "2026-05-29T13:34:00+05:30",
+                "estimated_delivery_time": "2026-06-01T13:34:00+05:30",
+                "current_status": "Packed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5410784800",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-05-30T17:34:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-29T13:34:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-244",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-462",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3898.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 701.64,
+                "total_amount_inr": 4599.64,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0050",
+                "customer_name": "Kavya Das",
+                "order_date": "2026-05-30T06:53:00+05:30",
+                "estimated_delivery_time": "2026-06-03T06:53:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-2753716402",
+                "courier_partner": "Ecom Express",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-05-31T11:53:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-30T06:53:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-434",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-204",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6498.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1169.64,
+                "total_amount_inr": 7667.64,
+                "payment_method": "Credit Card",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0051",
+                "customer_name": "Rahul Sharma",
+                "order_date": "2026-05-27T04:05:00+05:30",
+                "estimated_delivery_time": "2026-05-31T04:05:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-8330189726",
+                "courier_partner": "Delhivery",
+                "current_location": "Pune Hub, Maharashtra, India",
+                "last_updated": "2026-05-29T10:05:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T04:05:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-967",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-849",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-516",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Pune",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6396.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1151.28,
+                "total_amount_inr": 7547.28,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0052",
+                "customer_name": "Sneha Patel",
+                "order_date": "2026-05-31T10:34:00+05:30",
+                "estimated_delivery_time": "2026-06-04T10:34:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7479122645",
+                "courier_partner": "DTDC",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-05-31T21:34:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-31T10:34:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-999",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1200.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 216.0,
+                "total_amount_inr": 1416.0,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0053",
+                "customer_name": "Amit Singh",
+                "order_date": "2026-05-24T03:21:00+05:30",
+                "estimated_delivery_time": "2026-05-31T03:21:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5729724398",
+                "courier_partner": "Blue Dart",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-05-24T08:21:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-24T03:21:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-646",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-186",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3299.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 593.82,
+                "total_amount_inr": 3892.82,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0054",
+                "customer_name": "Riya Gupta",
+                "order_date": "2026-06-01T04:08:00+05:30",
+                "estimated_delivery_time": "2026-06-04T04:08:00+05:30",
+                "current_status": "Delivered",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9447623589",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Hyderabad Hub, Telangana, India",
+                "last_updated": "2026-06-02T13:08:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T04:08:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-136",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                },
+                {
+                    "item_id": "SKU-723",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                },
+                {
+                    "item_id": "SKU-944",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 10396.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1871.28,
+                "total_amount_inr": 12267.28,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0055",
+                "customer_name": "Vihaan Patel",
+                "order_date": "2026-05-22T20:06:00+05:30",
+                "estimated_delivery_time": "2026-05-26T20:06:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7229098861",
+                "courier_partner": "Ecom Express",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-25T08:06:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-22T20:06:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-139",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 899.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 161.82,
+                "total_amount_inr": 1060.82,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0056",
+                "customer_name": "Aditya Mehta",
+                "order_date": "2026-06-01T15:08:00+05:30",
+                "estimated_delivery_time": "2026-06-03T15:08:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9287261198",
+                "courier_partner": "Delhivery",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-06-02T22:08:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T15:08:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-294",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1798.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 323.64,
+                "total_amount_inr": 2121.64,
+                "payment_method": "COD",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0057",
+                "customer_name": "Pooja Kumar",
+                "order_date": "2026-05-23T08:42:00+05:30",
+                "estimated_delivery_time": "2026-05-26T08:42:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5063302791",
+                "courier_partner": "Delhivery",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-05-25T17:42:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T08:42:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-845",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                },
+                {
+                    "item_id": "SKU-724",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 4196.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 755.28,
+                "total_amount_inr": 4951.28,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0058",
+                "customer_name": "Anjali Trivedi",
+                "order_date": "2026-05-31T20:54:00+05:30",
+                "estimated_delivery_time": "2026-06-04T20:54:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4641272129",
+                "courier_partner": "Blue Dart",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-06-01T00:54:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-31T20:54:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-200",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-531",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-635",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 11196.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 2015.28,
+                "total_amount_inr": 13211.28,
+                "payment_method": "Net Banking",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0059",
+                "customer_name": "Amit Das",
+                "order_date": "2026-05-31T10:26:00+05:30",
+                "estimated_delivery_time": "2026-06-02T10:26:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4276549551",
+                "courier_partner": "Ecom Express",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-31T16:26:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-31T10:26:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-477",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-945",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 1,
+                    "unit_price_inr": 1999.0
+                },
+                {
+                    "item_id": "SKU-827",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 5097.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 917.46,
+                "total_amount_inr": 6014.46,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0060",
+                "customer_name": "Arjun Das",
+                "order_date": "2026-05-22T09:40:00+05:30",
+                "estimated_delivery_time": "2026-05-25T09:40:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6200497214",
+                "courier_partner": "Blue Dart",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-05-22T13:40:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-22T09:40:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-471",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-745",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 1,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 4697.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 845.46,
+                "total_amount_inr": 5542.46,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0061",
+                "customer_name": "Amit Sharma",
+                "order_date": "2026-05-31T04:37:00+05:30",
+                "estimated_delivery_time": "2026-06-07T04:37:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-2364420852",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Chennai Hub, Tamil Nadu, India",
+                "last_updated": "2026-06-01T08:37:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-31T04:37:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-508",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Chennai",
+                "state": "Tamil Nadu",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3998.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 719.64,
+                "total_amount_inr": 4717.64,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0062",
+                "customer_name": "Anjali Sharma",
+                "order_date": "2026-05-23T03:07:00+05:30",
+                "estimated_delivery_time": "2026-05-28T03:07:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5036307668",
+                "courier_partner": "Blue Dart",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-25T14:07:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T03:07:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-122",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-410",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                },
+                {
+                    "item_id": "SKU-768",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 7295.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1313.1,
+                "total_amount_inr": 8608.1,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0063",
+                "customer_name": "Riya Mehta",
+                "order_date": "2026-05-26T06:39:00+05:30",
+                "estimated_delivery_time": "2026-06-01T06:39:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5449842219",
+                "courier_partner": "Blue Dart",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-26T16:39:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-26T06:39:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-305",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-385",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-925",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 13194.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 2374.92,
+                "total_amount_inr": 15568.92,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0064",
+                "customer_name": "Priya Reddy",
+                "order_date": "2026-05-21T04:54:00+05:30",
+                "estimated_delivery_time": "2026-05-24T04:54:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7536551471",
+                "courier_partner": "Blue Dart",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-05-21T14:54:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-21T04:54:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-701",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                },
+                {
+                    "item_id": "SKU-165",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-951",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 9197.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1655.46,
+                "total_amount_inr": 10852.46,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0065",
+                "customer_name": "Neha Trivedi",
+                "order_date": "2026-05-26T20:34:00+05:30",
+                "estimated_delivery_time": "2026-06-02T20:34:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-8202721052",
+                "courier_partner": "Ecom Express",
+                "current_location": "Chennai Hub, Tamil Nadu, India",
+                "last_updated": "2026-05-27T22:34:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-26T20:34:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-764",
+                    "name": "Gaming Headset",
+                    "quantity": 2,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-824",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Chennai",
+                "state": "Tamil Nadu",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6597.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 1187.46,
+                "total_amount_inr": 7784.46,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0066",
+                "customer_name": "Rohan Patel",
+                "order_date": "2026-05-31T04:50:00+05:30",
+                "estimated_delivery_time": "2026-06-02T04:50:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3867988598",
+                "courier_partner": "Delhivery",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-06-02T12:50:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-31T04:50:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-938",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2400.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 432.0,
+                "total_amount_inr": 2832.0,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0067",
+                "customer_name": "Riya Reddy",
+                "order_date": "2026-05-23T08:05:00+05:30",
+                "estimated_delivery_time": "2026-05-25T08:05:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5251451064",
+                "courier_partner": "Delhivery",
+                "current_location": "Hyderabad Hub, Telangana, India",
+                "last_updated": "2026-05-25T10:05:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T08:05:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-621",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-545",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6198.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1115.64,
+                "total_amount_inr": 7313.64,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0068",
+                "customer_name": "Sai Reddy",
+                "order_date": "2026-05-30T05:03:00+05:30",
+                "estimated_delivery_time": "2026-06-05T05:03:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-8486037235",
+                "courier_partner": "DTDC",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-31T08:03:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-30T05:03:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-197",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                },
+                {
+                    "item_id": "SKU-951",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-655",
+                    "name": "Gaming Headset",
+                    "quantity": 2,
+                    "unit_price_inr": 2999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 14196.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 2555.28,
+                "total_amount_inr": 16751.28,
+                "payment_method": "COD",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0069",
+                "customer_name": "Aarav Gupta",
+                "order_date": "2026-05-20T11:00:00+05:30",
+                "estimated_delivery_time": "2026-05-22T11:00:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-8800535937",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-05-21T17:00:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-20T11:00:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-849",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-338",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-317",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 8797.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1583.46,
+                "total_amount_inr": 10380.46,
+                "payment_method": "COD",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0070",
+                "customer_name": "Rohan Patel",
+                "order_date": "2026-05-23T15:00:00+05:30",
+                "estimated_delivery_time": "2026-05-26T15:00:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-1138996554",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-25T21:00:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T15:00:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-173",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-916",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-775",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 8797.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1583.46,
+                "total_amount_inr": 10380.46,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0071",
+                "customer_name": "Pooja Kumar",
+                "order_date": "2026-05-25T09:49:00+05:30",
+                "estimated_delivery_time": "2026-05-28T09:49:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6635443734",
+                "courier_partner": "Delhivery",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-05-25T15:49:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-25T09:49:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-906",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-816",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3299.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 593.82,
+                "total_amount_inr": 3892.82,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0072",
+                "customer_name": "Aditya Singh",
+                "order_date": "2026-05-30T17:51:00+05:30",
+                "estimated_delivery_time": "2026-06-05T17:51:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9177076997",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Mumbai Hub, Maharashtra, India",
+                "last_updated": "2026-06-01T01:51:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-30T17:51:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-387",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-245",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 2,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Mumbai",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 5796.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1043.28,
+                "total_amount_inr": 6839.28,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0073",
+                "customer_name": "Aditya Singh",
+                "order_date": "2026-05-20T18:40:00+05:30",
+                "estimated_delivery_time": "2026-05-22T18:40:00+05:30",
+                "current_status": "Delivered",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5386623468",
+                "courier_partner": "DTDC",
+                "current_location": "Pune Hub, Maharashtra, India",
+                "last_updated": "2026-05-23T02:40:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-20T18:40:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-627",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                },
+                {
+                    "item_id": "SKU-418",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Pune",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 7897.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1421.46,
+                "total_amount_inr": 9318.46,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0074",
+                "customer_name": "Aarav Kumar",
+                "order_date": "2026-05-22T08:49:00+05:30",
+                "estimated_delivery_time": "2026-05-25T08:49:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-8632906497",
+                "courier_partner": "DTDC",
+                "current_location": "Pune Hub, Maharashtra, India",
+                "last_updated": "2026-05-24T09:49:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-22T08:49:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-231",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Pune",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2499.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 449.82,
+                "total_amount_inr": 2948.82,
+                "payment_method": "UPI",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0075",
+                "customer_name": "Anjali Patel",
+                "order_date": "2026-05-26T20:39:00+05:30",
+                "estimated_delivery_time": "2026-06-01T20:39:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3114655741",
+                "courier_partner": "Ecom Express",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-27T01:39:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-26T20:39:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-331",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-650",
+                    "name": "Monitor Stand",
+                    "quantity": 1,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1799.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 323.82,
+                "total_amount_inr": 2122.82,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0076",
+                "customer_name": "Amit Reddy",
+                "order_date": "2026-05-28T14:12:00+05:30",
+                "estimated_delivery_time": "2026-06-01T14:12:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-2007310406",
+                "courier_partner": "Delhivery",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-29T17:12:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-28T14:12:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-282",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-680",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2097.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 377.46,
+                "total_amount_inr": 2474.46,
+                "payment_method": "COD",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0077",
+                "customer_name": "Kavya Mehta",
+                "order_date": "2026-06-02T07:41:00+05:30",
+                "estimated_delivery_time": "2026-06-05T07:41:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4864618024",
+                "courier_partner": "DTDC",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-06-04T16:41:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-02T07:41:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-928",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-747",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-390",
+                    "name": "USB-C Hub",
+                    "quantity": 1,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 5696.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1025.28,
+                "total_amount_inr": 6721.28,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0078",
+                "customer_name": "Aarav Reddy",
+                "order_date": "2026-05-29T18:46:00+05:30",
+                "estimated_delivery_time": "2026-06-01T18:46:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-5261776631",
+                "courier_partner": "DTDC",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-05-31T04:46:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-29T18:46:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-296",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 1,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1999.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 359.82,
+                "total_amount_inr": 2358.82,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0079",
+                "customer_name": "Aarav Mehta",
+                "order_date": "2026-05-25T15:58:00+05:30",
+                "estimated_delivery_time": "2026-05-30T15:58:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9581198216",
+                "courier_partner": "DTDC",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-05-26T00:58:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-25T15:58:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-467",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1798.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 323.64,
+                "total_amount_inr": 2121.64,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0080",
+                "customer_name": "Priya Sharma",
+                "order_date": "2026-05-30T14:09:00+05:30",
+                "estimated_delivery_time": "2026-06-05T14:09:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6133092957",
+                "courier_partner": "Ecom Express",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-05-31T01:09:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-30T14:09:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-537",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                },
+                {
+                    "item_id": "SKU-343",
+                    "name": "Gaming Headset",
+                    "quantity": 2,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-614",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 10794.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1942.92,
+                "total_amount_inr": 12736.92,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0081",
+                "customer_name": "Sneha Mehta",
+                "order_date": "2026-05-24T11:18:00+05:30",
+                "estimated_delivery_time": "2026-05-29T11:18:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4580927175",
+                "courier_partner": "DTDC",
+                "current_location": "Hyderabad Hub, Telangana, India",
+                "last_updated": "2026-05-24T14:18:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-24T11:18:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-850",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 1798.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 323.64,
+                "total_amount_inr": 2121.64,
+                "payment_method": "UPI",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0082",
+                "customer_name": "Amit Gupta",
+                "order_date": "2026-05-31T15:56:00+05:30",
+                "estimated_delivery_time": "2026-06-06T15:56:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6874308197",
+                "courier_partner": "DTDC",
+                "current_location": "Chennai Hub, Tamil Nadu, India",
+                "last_updated": "2026-06-01T01:56:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-31T15:56:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-304",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-718",
+                    "name": "USB-C Hub",
+                    "quantity": 1,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Chennai",
+                "state": "Tamil Nadu",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2697.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 485.46,
+                "total_amount_inr": 3182.46,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0083",
+                "customer_name": "Aditya Nair",
+                "order_date": "2026-05-20T18:57:00+05:30",
+                "estimated_delivery_time": "2026-05-23T18:57:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-1994801546",
+                "courier_partner": "Delhivery",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-05-21T21:57:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-20T18:57:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-803",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2400.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 432.0,
+                "total_amount_inr": 2832.0,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0084",
+                "customer_name": "Priya Patel",
+                "order_date": "2026-05-20T15:00:00+05:30",
+                "estimated_delivery_time": "2026-05-26T15:00:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6627581674",
+                "courier_partner": "Blue Dart",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-22T22:00:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-20T15:00:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-979",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                },
+                {
+                    "item_id": "SKU-467",
+                    "name": "Mechanical Keyboard",
+                    "quantity": 2,
+                    "unit_price_inr": 3499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 9996.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1799.28,
+                "total_amount_inr": 11795.28,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0085",
+                "customer_name": "Sneha Reddy",
+                "order_date": "2026-05-27T23:39:00+05:30",
+                "estimated_delivery_time": "2026-06-02T23:39:00+05:30",
+                "current_status": "Packed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-8644868001",
+                "courier_partner": "Blue Dart",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-05-28T10:39:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T23:39:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-775",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 4998.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 899.64,
+                "total_amount_inr": 5897.64,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0086",
+                "customer_name": "Arjun Patel",
+                "order_date": "2026-05-25T09:58:00+05:30",
+                "estimated_delivery_time": "2026-05-29T09:58:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9003752199",
+                "courier_partner": "DTDC",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-05-25T16:58:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-25T09:58:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-935",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 899.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 161.82,
+                "total_amount_inr": 1060.82,
+                "payment_method": "Credit Card",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0087",
+                "customer_name": "Kavya Singh",
+                "order_date": "2026-05-21T11:47:00+05:30",
+                "estimated_delivery_time": "2026-05-25T11:47:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9423109480",
+                "courier_partner": "Delhivery",
+                "current_location": "Bangalore Hub, Karnataka, India",
+                "last_updated": "2026-05-22T15:47:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-21T11:47:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-835",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-262",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3898.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 701.64,
+                "total_amount_inr": 4599.64,
+                "payment_method": "Debit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0088",
+                "customer_name": "Sai Nair",
+                "order_date": "2026-05-29T05:40:00+05:30",
+                "estimated_delivery_time": "2026-06-02T05:40:00+05:30",
+                "current_status": "Order Placed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-2151697571",
+                "courier_partner": "Blue Dart",
+                "current_location": "Surat Hub, Gujarat, India",
+                "last_updated": "2026-05-31T06:40:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-29T05:40:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-550",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-816",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Surat",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 7997.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1439.46,
+                "total_amount_inr": 9436.46,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0089",
+                "customer_name": "Arjun Trivedi",
+                "order_date": "2026-06-01T17:01:00+05:30",
+                "estimated_delivery_time": "2026-06-06T17:01:00+05:30",
+                "current_status": "Cancelled",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4019088090",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Hyderabad Hub, Telangana, India",
+                "last_updated": "2026-06-02T04:01:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-01T17:01:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-101",
+                    "name": "Gaming Headset",
+                    "quantity": 2,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-132",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                },
+                {
+                    "item_id": "SKU-107",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 10196.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 1835.28,
+                "total_amount_inr": 12031.28,
+                "payment_method": "Net Banking",
+                "payment_status": "Refunded"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0090",
+                "customer_name": "Riya Nair",
+                "order_date": "2026-05-23T17:23:00+05:30",
+                "estimated_delivery_time": "2026-05-28T17:23:00+05:30",
+                "current_status": "Delivered",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7543056425",
+                "courier_partner": "Blue Dart",
+                "current_location": "Mumbai Hub, Maharashtra, India",
+                "last_updated": "2026-05-25T22:23:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T17:23:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-536",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Mumbai",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2999.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 539.82,
+                "total_amount_inr": 3538.82,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0091",
+                "customer_name": "Anjali Reddy",
+                "order_date": "2026-05-25T04:24:00+05:30",
+                "estimated_delivery_time": "2026-05-28T04:24:00+05:30",
+                "current_status": "Packed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7921806852",
+                "courier_partner": "Blue Dart",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-27T09:24:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-25T04:24:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-762",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-833",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-285",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 5495.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 989.1,
+                "total_amount_inr": 6484.1,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0092",
+                "customer_name": "Neha Nair",
+                "order_date": "2026-05-27T20:32:00+05:30",
+                "estimated_delivery_time": "2026-06-01T20:32:00+05:30",
+                "current_status": "Delivered",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6159067563",
+                "courier_partner": "Blue Dart",
+                "current_location": "Kolkata Hub, West Bengal, India",
+                "last_updated": "2026-05-29T05:32:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T20:32:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-888",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-196",
+                    "name": "USB-C Hub",
+                    "quantity": 1,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 4498.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 809.64,
+                "total_amount_inr": 5307.64,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0093",
+                "customer_name": "Amit Patel",
+                "order_date": "2026-05-26T22:21:00+05:30",
+                "estimated_delivery_time": "2026-06-01T22:21:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-7477831909",
+                "courier_partner": "Blue Dart",
+                "current_location": "Bangalore Hub, Karnataka, India",
+                "last_updated": "2026-05-28T10:21:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-26T22:21:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-220",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2499.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 449.82,
+                "total_amount_inr": 2948.82,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0094",
+                "customer_name": "Aditya Trivedi",
+                "order_date": "2026-06-02T03:52:00+05:30",
+                "estimated_delivery_time": "2026-06-09T03:52:00+05:30",
+                "current_status": "Delivered",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-8638980779",
+                "courier_partner": "Ecom Express",
+                "current_location": "Pune Hub, Maharashtra, India",
+                "last_updated": "2026-06-03T05:52:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-06-02T03:52:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-950",
+                    "name": "Laptop Sleeve",
+                    "quantity": 1,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-340",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Pune",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3598.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 647.64,
+                "total_amount_inr": 4245.64,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0095",
+                "customer_name": "Aarav Singh",
+                "order_date": "2026-05-23T06:57:00+05:30",
+                "estimated_delivery_time": "2026-05-29T06:57:00+05:30",
+                "current_status": "Packed",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-9359211592",
+                "courier_partner": "DTDC",
+                "current_location": "Mumbai Hub, Maharashtra, India",
+                "last_updated": "2026-05-24T15:57:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T06:57:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-927",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-102",
+                    "name": "Gaming Headset",
+                    "quantity": 1,
+                    "unit_price_inr": 2999.0
+                },
+                {
+                    "item_id": "SKU-653",
+                    "name": "USB-C Hub",
+                    "quantity": 2,
+                    "unit_price_inr": 1499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Mumbai",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 6896.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1241.28,
+                "total_amount_inr": 8137.28,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0096",
+                "customer_name": "Vihaan Trivedi",
+                "order_date": "2026-05-28T05:46:00+05:30",
+                "estimated_delivery_time": "2026-05-31T05:46:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-4602913112",
+                "courier_partner": "Ecom Express",
+                "current_location": "Pune Hub, Maharashtra, India",
+                "last_updated": "2026-05-28T15:46:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-28T05:46:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-120",
+                    "name": "Wireless Mouse",
+                    "quantity": 2,
+                    "unit_price_inr": 899.0
+                },
+                {
+                    "item_id": "SKU-370",
+                    "name": "Webcam 1080p",
+                    "quantity": 2,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-711",
+                    "name": "Bluetooth Speaker",
+                    "quantity": 1,
+                    "unit_price_inr": 1999.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Pune",
+                "state": "Maharashtra",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 8795.0,
+                "shipping_fee_inr": 50.0,
+                "tax_inr": 1583.1,
+                "total_amount_inr": 10378.1,
+                "payment_method": "UPI",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0097",
+                "customer_name": "Anjali Nair",
+                "order_date": "2026-05-24T22:24:00+05:30",
+                "estimated_delivery_time": "2026-05-29T22:24:00+05:30",
+                "current_status": "In Transit",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-1395581556",
+                "courier_partner": "Ecom Express",
+                "current_location": "Jaipur Hub, Rajasthan, India",
+                "last_updated": "2026-05-26T10:24:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-24T22:24:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-896",
+                    "name": "Monitor Stand",
+                    "quantity": 2,
+                    "unit_price_inr": 1200.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2400.0,
+                "shipping_fee_inr": 100.0,
+                "tax_inr": 432.0,
+                "total_amount_inr": 2832.0,
+                "payment_method": "Credit Card",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0098",
+                "customer_name": "Neha Sharma",
+                "order_date": "2026-05-30T15:07:00+05:30",
+                "estimated_delivery_time": "2026-06-04T15:07:00+05:30",
+                "current_status": "Dispatched",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6042756705",
+                "courier_partner": "Ecom Express",
+                "current_location": "Ahmedabad Hub, Gujarat, India",
+                "last_updated": "2026-05-30T17:07:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-30T15:07:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-178",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                },
+                {
+                    "item_id": "SKU-322",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 3398.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 611.64,
+                "total_amount_inr": 4009.64,
+                "payment_method": "Net Banking",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0099",
+                "customer_name": "Vihaan Reddy",
+                "order_date": "2026-05-23T09:02:00+05:30",
+                "estimated_delivery_time": "2026-05-26T09:02:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Standard"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-3722239553",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-25T20:02:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-23T09:02:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-547",
+                    "name": "Webcam 1080p",
+                    "quantity": 1,
+                    "unit_price_inr": 2499.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Home",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2499.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 449.82,
+                "total_amount_inr": 2948.82,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        },
+        {
+            "order_details": {
+                "order_number": "ORD-202606-0100",
+                "customer_name": "Aarav Trivedi",
+                "order_date": "2026-05-27T19:46:00+05:30",
+                "estimated_delivery_time": "2026-06-01T19:46:00+05:30",
+                "current_status": "Out for Delivery",
+                "priority": "Express"
+            },
+            "tracking_info": {
+                "tracking_id": "AWB-IN-6394375609",
+                "courier_partner": "Amazon Shipping",
+                "current_location": "Delhi Hub, Delhi, India",
+                "last_updated": "2026-05-28T06:46:00+05:30",
+                "status_history": [
+                    {
+                        "timestamp": "2026-05-27T19:46:00+05:30",
+                        "status": "Order Placed",
+                        "location": "Online"
+                    }
+                ]
+            },
+            "items": [
+                {
+                    "item_id": "SKU-198",
+                    "name": "Laptop Sleeve",
+                    "quantity": 2,
+                    "unit_price_inr": 599.0
+                },
+                {
+                    "item_id": "SKU-639",
+                    "name": "Wireless Mouse",
+                    "quantity": 1,
+                    "unit_price_inr": 899.0
+                }
+            ],
+            "shipping_address": {
+                "type": "Office",
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India"
+            },
+            "billing_summary": {
+                "subtotal_inr": 2097.0,
+                "shipping_fee_inr": 0.0,
+                "tax_inr": 377.46,
+                "total_amount_inr": 2474.46,
+                "payment_method": "COD",
+                "payment_status": "Paid"
+            }
+        }
+    ]
+}
